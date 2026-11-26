@@ -1,0 +1,27 @@
+[
+  {
+    "query": "为什么混合检索常用 RRF 融合？k 的典型取值是多少？",
+    "expected_file": "rag_architecture.md",
+    "expected_keyword": "Reciprocal Rank Fusion"
+  },
+  {
+    "query": "文档切分时为什么需要设置 overlap 重叠区域？",
+    "expected_file": "rag_architecture.md",
+    "expected_keyword": "chunk_size=400"
+  },
+  {
+    "query": "AI Agent 执行生成的代码时如何保障宿主机安全？",
+    "expected_file": "agent_patterns.md",
+    "expected_keyword": "受限子进程"
+  },
+  {
+    "query": "ReAct 模式的核心流程是什么？",
+    "expected_file": "agent_patterns.md",
+    "expected_keyword": "Reasoning"
+  },
+  {
+    "query": "RAG 系统如何实现回答的可验证引用溯源？",
+    "expected_file": "rag_architecture.md",
+    "expected_keyword": "来源: 文件名#页码"
+  }
+]
